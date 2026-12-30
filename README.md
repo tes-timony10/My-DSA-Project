@@ -5,7 +5,7 @@ This is my first  Power BI project at The Incubator hub courtesy of Digital skil
 ## Project Overview
 This project involves the development of an interactive Sales Performance Dashboard using Microsoft Power BI to analyse business performance across different periods.
 
-##Tools Used
+## Tools Used
 - Microsoft Power BI
 - Power Query Ediotr
 - DAX 
@@ -18,7 +18,7 @@ This project involves the development of an interactive Sales Performance Dashbo
 - Evaluate business profitability
 - Identify opportunities for business growth
 
-##Author
+## Author
 Ayomide Adetunji
 
 Entry-Level Data ANalyst| Power BI| Excel
