@@ -22,3 +22,7 @@ This project involves the development of an interactive Sales Performance Dashbo
 Ayomide Adetunji
 
 Entry-Level Data Analyst| Power BI| Excel
+
+## Dashboard Preview
+
+![DSA Project 1.pbix](Project%20Dashboard.png)
