@@ -26,11 +26,11 @@ The financial analysis reveals that the business recorded a higher revenue in 20
 - Enhance Expense Management: Regularly monitor operating expenses and cost of sales to identify unnecessary costs, minimize waste and improve overall financial efficiency.
 - Improve Branch and Departmental Performance: Evaluate the performance of individual branches and departments to identify high performing and under-performing areas. Use these findings to guide resource allocation and improve operational productivity.
 
+## Dashboard Preview
+![DSA Project 1.pbix](Project%20Dashboard.png)
+
 ## Author
 Ayomide Adetunji
-
 Entry-Level Data Analyst| Power BI| Excel
 
-## Dashboard Preview
 
-![DSA Project 1.pbix](Project%20Dashboard.png)
