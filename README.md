@@ -21,4 +21,4 @@ This project involves the development of an interactive Sales Performance Dashbo
 ## Author
 Ayomide Adetunji
 
-Entry-Level Data ANalyst| Power BI| Excel
+Entry-Level Data Analyst| Power BI| Excel
